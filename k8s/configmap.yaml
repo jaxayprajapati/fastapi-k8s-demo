@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ai-app-config
+  namespace: ai-app
+data:
+  MODEL_NAME: "local-ml"
+  MODEL_VERSION: "v1.0"
